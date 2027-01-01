@@ -39,4 +39,6 @@ IDEA.md
 .hermes
 _archived/
 
-.claude
+.claude/*
+!.claude/hooks/
+!.claude/settings.json
