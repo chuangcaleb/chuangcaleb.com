@@ -1,0 +1,14 @@
+{
+	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+	"vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+	"files": {
+		"includes": ["**", "!src/content/sample-notes", "!!.claude/worktrees"]
+	},
+	"linter": {
+		"rules": { "nursery": { "noUnsafeTypeAssertion": "error" } }
+	},
+	"html": {
+		"experimentalFullSupportEnabled": true,
+		"formatter": { "enabled": true }
+	}
+}
