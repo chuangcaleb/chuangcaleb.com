@@ -56,7 +56,7 @@ it.each([
 	["Bash", { command: "git grep -rn story" }],
 	["Bash", { command: "rg story" }],
 	["Bash", { command: "ls | grep story" }],
-	["Bash", { command: "pnpm build:nosetup" }],
+	["Bash", { command: "pnpm build" }],
 ])("allows %s %j", (tool, input) => {
 	expect(isBlocked(tool, input)).toBe(false);
 });
