@@ -26,6 +26,6 @@ function touchesNotes({tool_name: tool, tool_input: input = {}, cwd = ''}) {
 }
 
 if (touchesNotes(JSON.parse(await text(process.stdin)))) {
-	console.error('Blocked: this could read the author\'s real notes. Use `sample-notes/` instead. To search the repo, use `git grep` or plain `rg`, which skip them.');
+	console.error('Blocked: this could read the author\'s real notes. Use `src/content/sample-notes/` instead. To search the repo, use `git grep` or plain `rg`, which skip them.');
 	process.exitCode = 2;
 }

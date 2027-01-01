@@ -11,6 +11,10 @@ tags:
   - sample
 down:
   - harbour
+  - storm-diaries
+  - salt-and-rope
+backlinks:
+  - harbour
 resources:
   - "[Example](https://example.com)"
 ---

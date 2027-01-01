@@ -17,9 +17,9 @@ Astro Docs: <https://docs.astro.build>
 ## Real notes are off limits
 
 Never open, search or print the author's notes in `src/content/obsidian-note/`,
-whether as files or as rendered pages. Use `sample-notes/` to see what a note
-looks like and to test. If the samples lack a feature, ask the author and add
-an invented example.
+whether as files or as rendered pages. Use `src/content/sample-notes/` to see
+what a note looks like and to test. If the samples lack a feature, ask the
+author and add an invented example.
 
 ## Development
 

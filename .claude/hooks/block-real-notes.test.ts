@@ -34,10 +34,10 @@ it('blocks commands run from inside the notes folder', () => {
 });
 
 it.each([
-	['Read', {file_path: '/repo/sample-notes/lighthouse.md'}],
+	['Read', {file_path: '/repo/src/content/sample-notes/Lighthouse.md'}],
 	['Write', {file_path: '/repo/AGENTS.md', content: 'Never read src/content/obsidian-note/'}],
 	['Grep', {pattern: 'obsidian-note', path: 'src'}],
-	['Bash', {command: 'cat sample-notes/lighthouse.md'}],
+	['Bash', {command: 'cat src/content/sample-notes/Lighthouse.md'}],
 	['Bash', {command: 'git grep -rn story'}],
 	['Bash', {command: 'rg story'}],
 	['Bash', {command: 'ls | grep story'}],
