@@ -14,6 +14,10 @@ Astro Docs: <https://docs.astro.build>
 - **Commits**: use conventional commits.
 - **Verify before committing**: run `pnpm check`, then `pnpm build`.
 
+Before implementing a ticket or spec, read `docs/agents/implementing.md`.
+
+Follow `CODING_STANDARDS.md` when you write or review.
+
 ## Real notes are off limits
 
 Never open, search or print the author's notes in `src/content/obsidian-note/`,
