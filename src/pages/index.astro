@@ -1,21 +1,16 @@
 ---
-import Hero from './_components/hero.astro';
-import Overview from './_components/overview/index.astro';
-import Experience from './_components/experience/index.astro';
-import Projects from './_components/projects/index.astro';
-import Notes from './_components/notes.astro';
-import Layout from '~/components/page/layout.astro';
-import SITE from '~/data/site.ts';
+const title = "chuangcaleb.com";
 ---
 
-<Layout
-	title={`${SITE.title} - ${SITE.subtitle}`}
-	description={SITE.description}
-	forehead
->
-	<Hero />
-	<Overview />
-	<Experience />
-	<Projects />
-	<Notes />
-</Layout>
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width">
+		<title>{title}</title>
+	</head>
+	<body>
+		<h1>{title}</h1>
+		<p>Version 4 is being built.</p>
+	</body>
+</html>
