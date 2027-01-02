@@ -18,7 +18,7 @@ pnpm format   # fix formatting and safe lint errors
 pnpm build    # build the site into dist/
 ```
 
-Look at [ROADMAP.md](ROADMAP.md) for what comes next.
+See [ROADMAP.md](ROADMAP.md).
 
 ## License
 

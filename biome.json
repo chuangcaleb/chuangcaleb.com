@@ -5,8 +5,24 @@
 		"includes": ["**", "!src/content/sample-notes", "!!.claude/worktrees"]
 	},
 	"linter": {
-		"rules": { "nursery": { "noUnsafeTypeAssertion": "error" } }
+		"rules": {
+			"correctness": { "useImportExtensions": "error" },
+			"nursery": { "noUnsafeTypeAssertion": "error" },
+			"style": {
+				"noDefaultExport": "error",
+				"useFilenamingConvention": {
+					"level": "error",
+					"options": { "filenameCases": ["kebab-case"] }
+				}
+			}
+		}
 	},
+	"overrides": [
+		{
+			"includes": ["*.config.ts"],
+			"linter": { "rules": { "style": { "noDefaultExport": "off" } } }
+		}
+	],
 	"html": {
 		"experimentalFullSupportEnabled": true,
 		"formatter": { "enabled": true }

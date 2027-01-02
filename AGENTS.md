@@ -30,12 +30,6 @@ author and add an invented example.
   formatting.
 - Never read or access `.env`. Nothing in v4 needs it yet.
 
-## Code Style
-
-- kebab-case filenames.
-- File extensions in relative imports.
-- Prefer named exports.
-
 ## Agent skills
 
 - **Issue tracker**: GitHub Issues via `gh` CLI. See `docs/agents/issue-tracker.md`.
